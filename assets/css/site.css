@@ -425,7 +425,28 @@ img[src*="icon-quran"] { background: linear-gradient(150deg, #10402e, #071a11); 
 /* hub card: neutral icon placeholder until the real app icons arrive */
 .hub-ph { width: 54px; height: 54px; border-radius: 16px; border: 1px dashed rgba(214, 178, 94, 0.35);
   background: linear-gradient(150deg, rgba(214, 178, 94, 0.10), rgba(255, 255, 255, 0.028)); }
-.hub-ph img { width: 100%; height: 100%; object-fit: contain; border-radius: 16px; }
+.hub-ph.has-icon { border: 0; background: none; box-shadow: 0 8px 22px rgba(0,0,0,.45); }
+.hub-ph img { width: 100%; height: 100%; object-fit: contain; border-radius: 16px; display: block; }
+
+/* ---- game page hero with a real app screen ---- */
+.game-hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: 44px; align-items: center; }
+.game-hero .hero-shot { display: flex; justify-content: center; }
+.game-hero .hero-shot img { display: block; width: auto; max-height: 430px; max-width: 268px; border-radius: 26px;
+  border: 1px solid rgba(214, 178, 94, 0.30); box-shadow: 0 30px 70px rgba(0, 0, 0, .55); }
+@media (max-width: 900px) {
+  .game-hero { grid-template-columns: 1fr; gap: 26px; }
+  .game-hero .hero-shot { justify-content: flex-start; }
+  .game-hero .hero-shot img { max-width: 200px; }
+}
+
+/* compact numbers grid on phones: two per row, no long column */
+@media (max-width: 760px) {
+  .game-facts { grid-template-columns: 1fr 1fr !important; gap: 8px; margin-top: 14px; }
+  .game-facts .f { padding: 10px 11px; border-radius: 13px; }
+  .game-facts .f span { font-size: 9.5px; letter-spacing: .07em; margin-bottom: 4px; }
+  .game-facts .f b { font-size: 12.5px; line-height: 1.35; }
+}
+@media (max-width: 560px) { .game-box .game-facts { grid-template-columns: 1fr 1fr !important; } }
 
 
 /* ---- real-screenshot gallery (2x2 desktop, swipe on phones) ---- */
