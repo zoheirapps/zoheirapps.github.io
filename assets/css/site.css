@@ -94,7 +94,7 @@ main, header, footer { position: relative; z-index: 1; }
 .nav { position: sticky; top: 0; z-index: 20; backdrop-filter: blur(14px); background: linear-gradient(to bottom, var(--nav-bg1), var(--nav-bg2)); border-bottom: 1px solid rgba(214, 178, 94, 0.12); }
 .nav-in { display: flex; align-items: center; gap: 18px; height: 74px; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-.brand img { width: 40px; height: 40px; border-radius: 11px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45); }
+.brand img { width: 40px; height: 40px; border-radius: 11px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45); background: linear-gradient(150deg, #10402e, #071a11); object-fit: contain; }
 .brand b { font-family: "Aref Ruqaa", serif; font-size: 24px; color: var(--gold-l); font-weight: 700; }
 html[lang="en"] .brand b { font-family: "Cormorant Garamond", serif; font-size: 26px; }
 .nav-links { display: flex; gap: 26px; margin-inline-start: auto; }
@@ -210,7 +210,7 @@ html[lang="en"] .card h3 { font-family: "Manrope", sans-serif; font-size: 17.5px
 .also { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .also-card { display: flex; gap: 20px; align-items: center; padding: 24px; border-radius: var(--radius); border: 1px solid var(--line-soft); background: linear-gradient(160deg, var(--panel-2), var(--panel)); text-decoration: none; color: inherit; transition: border-color 0.25s, transform 0.25s; }
 .also-card:hover { border-color: var(--line); transform: translateY(-3px); }
-.also-card img { width: 62px; height: 62px; border-radius: 16px; flex: 0 0 auto; box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45); }
+.also-card img { width: 62px; height: 62px; border-radius: 16px; flex: 0 0 auto; box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45); background: linear-gradient(150deg, #10402e, #071a11); object-fit: contain; }
 .also-card .txt2 { flex: 1 1 auto; min-width: 0; }
 .also-card b { display: block; font-size: 18px; color: var(--cream); margin-bottom: 4px; white-space: nowrap; }
 .also-card span.txt2 > span { font-size: 14px; color: var(--muted); display: block; line-height: 1.6; }
