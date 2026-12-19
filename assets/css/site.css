@@ -450,3 +450,8 @@ body[data-page="games"] .ar { display: block; direction: rtl; text-align: left; 
 body[data-page="games"] .card h3 .ar { font-size: 0.84em; color: var(--gold-l); margin-top: 5px; font-weight: 700; }
 body[data-page="games"] .card p .ar { font-size: 0.95em; color: #b9b8c8; margin-top: 6px; line-height: 1.8; }
 @media (max-width: 560px) { .game-box .game-facts { grid-template-columns: 1fr !important; } }
+
+/* hub card: neutral icon placeholder until the real app icons arrive */
+.hub-ph { width: 54px; height: 54px; border-radius: 16px; border: 1px dashed rgba(214, 178, 94, 0.35);
+  background: linear-gradient(150deg, rgba(214, 178, 94, 0.10), rgba(255, 255, 255, 0.028)); }
+.hub-ph img { width: 100%; height: 100%; object-fit: contain; border-radius: 16px; }
