@@ -189,7 +189,8 @@ html[lang="en"] .card h3 { font-family: "Manrope", sans-serif; font-size: 17.5px
 .legal { max-width: 860px; }
 .legal h2 { font-size: clamp(24px, 3vw, 34px); margin: 40px 0 10px; }
 .legal p, .legal li { color: var(--muted); }
-.legal ul { padding-inline-start: 22px; }
+.legal ul { padding-inline-start: 22px; list-style-position: outside; }
+.legal li { margin-bottom: 8px; }
 .legal table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 15px; }
 .legal th, .legal td { border: 1px solid var(--line-soft); padding: 10px 12px; text-align: start; color: var(--muted); }
 .legal th { color: var(--cream); background: rgba(255, 255, 255, 0.03); }
