@@ -339,34 +339,11 @@ img[src*="icon-quran"] { background: linear-gradient(150deg, #10402e, #071a11); 
    GAMES PAGE — English first, Arabic underneath (stacked),
    collection hub + one section per game
    ============================================================ */
-body[data-page="games"] .t-en { display: block !important; }
-body[data-page="games"] .t-ar {
   display: block !important;
   direction: rtl;
   text-align: left;
   font-family: "Cairo", "Noto Kufi Arabic", sans-serif;
 }
-body[data-page="games"] .lang { display: none; }
-body[data-page="games"] .nav-links a { display: flex; flex-direction: column; line-height: 1.2; font-size: 14px; }
-body[data-page="games"] .nav-links a .t-ar { font-size: 12px; color: rgba(185, 184, 200, 0.75); }
-body[data-page="games"] .brand b { display: flex; flex-direction: column; line-height: 1.1; }
-body[data-page="games"] .brand b .t-ar { font-size: 12px; color: rgba(214, 178, 94, 0.72); font-family: "Cairo", sans-serif; letter-spacing: 0; }
-body[data-page="games"] .display .t-ar { font-family: "Cairo", sans-serif; font-weight: 800; font-size: 0.72em; line-height: 1.5; color: var(--gold-l); margin-top: 8px; letter-spacing: 0; }
-body[data-page="games"] .hero h1 .t-ar { font-size: 0.5em; -webkit-text-fill-color: var(--gold-l); color: var(--gold-l); }
-body[data-page="games"] .hero h2 .t-ar { font-size: 0.82em; color: rgba(240, 233, 214, 0.78); margin-top: 6px; }
-body[data-page="games"] .eyebrow .t-ar { font-size: 12px; letter-spacing: 0; color: var(--gold); opacity: 0.9; }
-body[data-page="games"] .stat .t-ar { font-size: 13px; color: var(--muted); }
-body[data-page="games"] .card h3 .t-ar { font-size: 0.86em; color: var(--gold-l); margin-top: 4px; }
-body[data-page="games"] .card p .t-ar { font-size: 0.95em; color: #b9b8c8; margin-top: 5px; }
-body[data-page="games"] .split p .t-ar { color: #b9b8c8; font-size: 0.96em; margin-top: 6px; }
-body[data-page="games"] .bullets li .t-ar { font-size: 0.94em; color: #b9b8c8; margin-top: 3px; }
-body[data-page="games"] .chip .t-ar { font-size: 0.92em; }
-body[data-page="games"] .also-card .t-ar { font-size: 0.9em; color: var(--muted); }
-body[data-page="games"] .test-step p .t-ar { font-size: 0.96em; color: rgba(240, 233, 214, 0.85); margin-top: 6px; }
-body[data-page="games"] .test-note .t-ar { font-size: 0.96em; }
-body[data-page="games"] .btn .txt { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.15; }
-body[data-page="games"] .btn .txt small .t-ar { font-size: 11px; }
-body[data-page="games"] .hero-note .t-ar { font-size: 0.94em; }
 
 /* test link buttons: same gold button as the group button */
 .test-app-btn { width: 100%; justify-content: center; text-align: center; padding: 13px 18px; font-size: 15px; }
@@ -432,7 +409,6 @@ body[data-page="games"] .hero-note .t-ar { font-size: 0.94em; }
 @media (max-width: 560px) {
   .game-box, .game-why { padding: 18px 18px; }
   .game-facts { grid-template-columns: 1fr; }
-  body[data-page="games"] .display .t-ar { font-size: 0.78em; }
 }
 
 /* test buttons must wrap inside the card on phones */
@@ -440,18 +416,26 @@ body[data-page="games"] .hero-note .t-ar { font-size: 0.94em; }
 .test-app-btn span { white-space: normal; }
 .test-step-body { min-width: 0; }
 .test-step p { overflow-wrap: anywhere; }
-body[data-page="games"] .test-card { overflow-x: clip; }
 
 /* gold buttons: dark label on gold, both languages */
 .test-cta, .test-cta .t-en, .test-cta .t-ar { color: #1d1608 !important; }
 
-/* generic .ar line (game pages): always on its own line, Arabic shape */
-body[data-page="games"] .ar { display: block; direction: rtl; text-align: left; font-family: "Cairo", "Noto Kufi Arabic", sans-serif; }
-body[data-page="games"] .card h3 .ar { font-size: 0.84em; color: var(--gold-l); margin-top: 5px; font-weight: 700; }
-body[data-page="games"] .card p .ar { font-size: 0.95em; color: #b9b8c8; margin-top: 6px; line-height: 1.8; }
 @media (max-width: 560px) { .game-box .game-facts { grid-template-columns: 1fr !important; } }
 
 /* hub card: neutral icon placeholder until the real app icons arrive */
 .hub-ph { width: 54px; height: 54px; border-radius: 16px; border: 1px dashed rgba(214, 178, 94, 0.35);
   background: linear-gradient(150deg, rgba(214, 178, 94, 0.10), rgba(255, 255, 255, 0.028)); }
 .hub-ph img { width: 100%; height: 100%; object-fit: contain; border-radius: 16px; }
+
+
+/* ---- real-screenshot gallery (2x2 desktop, swipe on phones) ---- */
+.gal { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; margin-top: 6px; }
+.shot2 { margin: 0; }
+.shot2 .phone2 { border-radius: 30px; border: 1px solid var(--line); background: #0c0818; padding: 10px; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+.shot2 .phone2 img { display: block; width: 100%; border-radius: 22px; }
+.shot2 figcaption { margin-top: 12px; color: #b9b8c8; font-size: 14.5px; line-height: 1.6; }
+@media (max-width: 760px) {
+  .gal { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+  .gal .shot2 { flex: 0 0 78%; scroll-snap-align: center; }
+}
+.factline { color: var(--gold-l); font-size: 14px; letter-spacing: .01em; margin: 8px 0 0; }
