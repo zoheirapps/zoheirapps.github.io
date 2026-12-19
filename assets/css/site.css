@@ -369,6 +369,15 @@ img[src*="icon-quran"] { background: linear-gradient(150deg, #10402e, #071a11); 
 .hub-card b { font-family: "Manrope", sans-serif; font-size: 20px; font-weight: 800; color: var(--cream); line-height: 1.25; }
 .hub-card .ar { font-family: "Cairo", sans-serif; font-weight: 700; font-size: 15px; color: var(--gold-l); direction: rtl; text-align: left; margin-top: -4px; }
 .hub-card p { margin: 0; color: var(--muted); font-size: 14.5px; line-height: 1.7; }
+
+/* hub card thumbnails */
+.hub-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; margin-bottom: 14px; }
+.hub-shots img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; object-position: top center;
+  border-radius: 10px; border: 1px solid rgba(214, 178, 94, 0.22); display: block; background: #1a1230; }
+.hub-card .hub-title { display: flex; align-items: center; gap: 11px; }
+.hub-card .hub-title b { font-family: "Manrope", sans-serif; font-size: 20px; font-weight: 800; color: var(--cream); line-height: 1.25; }
+.hub-card .hub-title .hub-ph { flex: 0 0 auto; width: 40px; height: 40px; border-radius: 12px; }
+.hub-card .hub-title .hub-ph img { border-radius: 12px; }
 .hub-card .go { margin-top: auto; color: var(--gold-l); font-size: 13.5px; font-weight: 700; }
 @media (max-width: 900px) { .hub-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 620px) { .hub-grid { grid-template-columns: 1fr; } }
