@@ -250,6 +250,7 @@ img[src*="icon-quran"] { background: linear-gradient(150deg, #10402e, #071a11); 
 .test-step p { margin: 0; color: var(--cream); font-size: 16px; line-height: 1.7; }
 .test-step a { color: var(--gold-l); text-decoration: none; border-bottom: 1px solid var(--line); }
 .test-note { color: var(--muted); font-size: 14.5px; margin: 0 0 28px; }
+.test-note a { color: var(--gold-l); text-decoration: none; border-bottom: 1px solid var(--line); }
 .test-apps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .test-app { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 16px; text-decoration: none; color: var(--cream); background: linear-gradient(150deg, rgba(224, 185, 100, 0.10), rgba(255, 255, 255, 0.02)); transition: transform 0.18s ease, border-color 0.18s ease; }
 .test-app:hover { transform: translateY(-2px); border-color: var(--gold); }
