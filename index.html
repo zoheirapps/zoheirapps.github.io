@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تطبيقات — قرآن ورد وتلاوة · صلوات · سودوكو و اكس او</title>
+<meta name="description" content="ثلاثة تطبيقات أندرويد: مصحف وورد وتلاوة، مواقيت الصلاة والأذان، وثلاث ألعاب.">
+<meta property="og:title" content="تطبيقات — قرآن ورد وتلاوة · صلوات · سودوكو و اكس او">
+<meta property="og:description" content="ثلاثة تطبيقات أندرويد: مصحف وورد وتلاوة، مواقيت الصلاة والأذان، وثلاث ألعاب.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/icon-salawat.png">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-app="salawat" data-page="index">
+<div class="bg-ornaments"></div>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html">
+      <b><span class="t-ar">تطبيقات</span><span class="t-en">Apps</span></b>
+    </a>
+    <nav class="nav-links"><a href="#apps"><span class="t-ar">التطبيقات</span><span class="t-en">The apps</span></a></nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="ar" class="on">عربي</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+  </div>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="wrap" style="text-align:center">
+    <span class="eyebrow"><span class="t-ar">وقف خيري · بلا إعلانات في تطبيقات القرآن وصلوات</span><span class="t-en">A charitable waqf · No ads in the Quran and Salawat apps</span></span>
+    <h1 class="display" style="font-size:clamp(44px,6vw,76px);margin:20px 0 10px"><span class="t-ar">ثلاثة تطبيقات</span><span class="t-en">Three apps</span></h1>
+    <p class="lead" style="margin:0 auto 8px;max-width:34em"><span class="t-ar">مصحف كامل وورد وتسميع، ومواقيت صلاة وأذان وأذكار، وثلاث ألعاب في تطبيق — كلها من عمل واحد.</span><span class="t-en">A full mushaf with wird and recitation checking, prayer times with adhan and adhkar, and three games in one app.</span></p>
+    <div class="rule" style="max-width:320px;margin:26px auto 0"><i></i></div>
+  </div>
+</section>
+<section id="apps" style="padding-top:10px">
+  <div class="wrap">
+    <div class="also" style="grid-template-columns:1fr">
+      <a class="also-card" href="quran.html" style="padding:28px">
+        <img src="assets/img/icon-quran.png" alt="" style="width:76px;height:76px;border-radius:20px">
+        <span class="txt2">
+          <b style="font-size:20px"><span class="t-ar">قرآن ورد وتلاوة</span><span class="t-en">Quran Tilawa</span></b>
+          <span style="font-size:15px"><span class="t-ar">مصحف كامل، ٣٣ قارئًا، تفسير، ورد يومي، وتسميع يسمعك ويصحّح لك.</span><span class="t-en">Full mushaf, 33 reciters, tafsir, a daily wird, and recitation checking.</span></span>
+        </span>
+        <span class="arrow">←</span>
+      </a>
+      <a class="also-card" href="salawat.html" style="padding:28px">
+        <img src="assets/img/icon-salawat.png" alt="" style="width:76px;height:76px;border-radius:20px">
+        <span class="txt2">
+          <b style="font-size:20px"><span class="t-ar">صلوات</span><span class="t-en">Salawat</span></b>
+          <span style="font-size:15px"><span class="t-ar">مواقيت الصلاة والأذان والأذكار، ومتتبع صلواتك — بلا إعلانات.</span><span class="t-en">Prayer times, adhan, adhkar and a prayer tracker — no ads.</span></span>
+        </span>
+        <span class="arrow">←</span>
+      </a>
+      <a class="also-card" href="games.html" style="padding:28px">
+        <img src="assets/img/icon-games.png" alt="" style="width:76px;height:76px;border-radius:20px">
+        <span class="txt2">
+          <b style="font-size:20px"><span class="t-ar">سودوكو و اكس او</span><span class="t-en">Sudoku & XO</span></b>
+          <span style="font-size:15px"><span class="t-ar">ثلاث ألعاب في تطبيق واحد: سودوكو، واكس أو، وأربعة في صف.</span><span class="t-en">Three games in one: Sudoku, XO and Connect 4.</span></span>
+        </span>
+        <span class="arrow">←</span>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap foot-in">
+    <span>© <span class="t-ar">تطبيقات — وقف خيري</span><span class="t-en">Apps — a charitable waqf</span></span>
+    <span><a href="mailto:zoheir.salman@gmail.com">zoheir.salman@gmail.com</a></span>
+  </div>
+</footer>
+<script>
+(function () {
+  var KEY = "appsite-lang";
+  var html = document.documentElement;
+  var btns = document.querySelectorAll(".lang button");
+  function set(l) {
+    html.lang = l;
+    html.dir = l === "ar" ? "rtl" : "ltr";
+    btns.forEach(function (b) { b.classList.toggle("on", b.dataset.lang === l); });
+    try { localStorage.setItem(KEY, l); } catch (e) {}
+  }
+  btns.forEach(function (b) { b.addEventListener("click", function () { set(b.dataset.lang); }); });
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  if (saved) set(saved);
+})();
+</script>
+</body>
+</html>
