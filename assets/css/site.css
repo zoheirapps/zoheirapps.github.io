@@ -333,3 +333,119 @@ img[src*="icon-quran"] { background: linear-gradient(150deg, #10402e, #071a11); 
 .guide-test .bi-ar { margin-top: 4px; color: var(--gold-l); }
 .guide-tip { margin: 14px 0 0; font-size: 14.5px; color: var(--muted); line-height: 1.75; }
 @media (max-width: 900px) { .guide-facts { grid-template-columns: 1fr; gap: 15px; } .guide-card { padding: 26px 20px; } }
+
+
+/* ============================================================
+   GAMES PAGE — English first, Arabic underneath (stacked),
+   collection hub + one section per game
+   ============================================================ */
+body[data-page="games"] .t-en { display: block !important; }
+body[data-page="games"] .t-ar {
+  display: block !important;
+  direction: rtl;
+  text-align: left;
+  font-family: "Cairo", "Noto Kufi Arabic", sans-serif;
+}
+body[data-page="games"] .lang { display: none; }
+body[data-page="games"] .nav-links a { display: flex; flex-direction: column; line-height: 1.2; font-size: 14px; }
+body[data-page="games"] .nav-links a .t-ar { font-size: 12px; color: rgba(185, 184, 200, 0.75); }
+body[data-page="games"] .brand b { display: flex; flex-direction: column; line-height: 1.1; }
+body[data-page="games"] .brand b .t-ar { font-size: 12px; color: rgba(214, 178, 94, 0.72); font-family: "Cairo", sans-serif; letter-spacing: 0; }
+body[data-page="games"] .display .t-ar { font-family: "Cairo", sans-serif; font-weight: 800; font-size: 0.72em; line-height: 1.5; color: var(--gold-l); margin-top: 8px; letter-spacing: 0; }
+body[data-page="games"] .hero h1 .t-ar { font-size: 0.5em; -webkit-text-fill-color: var(--gold-l); color: var(--gold-l); }
+body[data-page="games"] .hero h2 .t-ar { font-size: 0.82em; color: rgba(240, 233, 214, 0.78); margin-top: 6px; }
+body[data-page="games"] .eyebrow .t-ar { font-size: 12px; letter-spacing: 0; color: var(--gold); opacity: 0.9; }
+body[data-page="games"] .stat .t-ar { font-size: 13px; color: var(--muted); }
+body[data-page="games"] .card h3 .t-ar { font-size: 0.86em; color: var(--gold-l); margin-top: 4px; }
+body[data-page="games"] .card p .t-ar { font-size: 0.95em; color: #b9b8c8; margin-top: 5px; }
+body[data-page="games"] .split p .t-ar { color: #b9b8c8; font-size: 0.96em; margin-top: 6px; }
+body[data-page="games"] .bullets li .t-ar { font-size: 0.94em; color: #b9b8c8; margin-top: 3px; }
+body[data-page="games"] .chip .t-ar { font-size: 0.92em; }
+body[data-page="games"] .also-card .t-ar { font-size: 0.9em; color: var(--muted); }
+body[data-page="games"] .test-step p .t-ar { font-size: 0.96em; color: rgba(240, 233, 214, 0.85); margin-top: 6px; }
+body[data-page="games"] .test-note .t-ar { font-size: 0.96em; }
+body[data-page="games"] .btn .txt { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.15; }
+body[data-page="games"] .btn .txt small .t-ar { font-size: 11px; }
+body[data-page="games"] .hero-note .t-ar { font-size: 0.94em; }
+
+/* test link buttons: same gold button as the group button */
+.test-app-btn { width: 100%; justify-content: center; text-align: center; padding: 13px 18px; font-size: 15px; }
+.test-app-btn .t-en, .test-app-btn .t-ar { line-height: 1.3; }
+.test-app-btn .t-ar { font-size: 13px; opacity: 0.92; }
+
+/* collection hub */
+#hub { padding: 10px 0 40px; }
+.hub-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 26px; }
+.hub-card {
+  display: flex; flex-direction: column; gap: 10px; padding: 22px 22px 20px;
+  border: 1px solid var(--line); border-radius: 20px; text-decoration: none;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.012));
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+.hub-card:hover { transform: translateY(-3px); border-color: var(--gold); }
+.hub-card .pill {
+  align-self: flex-start; font-size: 11.5px; letter-spacing: 0.06em; text-transform: uppercase;
+  padding: 5px 12px; border-radius: 999px; border: 1px solid var(--line);
+  color: var(--gold-l); background: rgba(214, 178, 94, 0.08); font-family: "Manrope", sans-serif; font-weight: 700;
+}
+.hub-card .pill.soon { color: #b9b8c8; border-color: var(--line-soft); background: rgba(255, 255, 255, 0.04); }
+.hub-card b { font-family: "Manrope", sans-serif; font-size: 20px; font-weight: 800; color: var(--cream); line-height: 1.25; }
+.hub-card .ar { font-family: "Cairo", sans-serif; font-weight: 700; font-size: 15px; color: var(--gold-l); direction: rtl; text-align: left; margin-top: -4px; }
+.hub-card p { margin: 0; color: var(--muted); font-size: 14.5px; line-height: 1.7; }
+.hub-card .go { margin-top: auto; color: var(--gold-l); font-size: 13.5px; font-weight: 700; }
+@media (max-width: 900px) { .hub-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 620px) { .hub-grid { grid-template-columns: 1fr; } }
+
+/* one section per game */
+.game-sec { padding: 64px 0; border-top: 1px solid var(--line-soft); }
+.game-head { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 6px; }
+.game-head h2 { font-family: "Manrope", sans-serif; font-weight: 800; font-size: clamp(28px, 3.6vw, 42px); color: var(--cream); margin: 0; line-height: 1.15; }
+.game-head h2 span.ar { display: block; font-family: "Cairo", sans-serif; font-weight: 800; font-size: 0.62em; color: var(--gold-l); direction: rtl; text-align: left; margin-top: 6px; }
+.game-status { font-size: 11.5px; letter-spacing: 0.06em; text-transform: uppercase; padding: 6px 13px; border-radius: 999px; border: 1px solid var(--line); color: var(--gold-l); background: rgba(214, 178, 94, 0.08); font-family: "Manrope", sans-serif; font-weight: 700; }
+.game-status.soon { color: #b9b8c8; border-color: var(--line-soft); background: rgba(255, 255, 255, 0.04); }
+.game-lead { color: var(--muted); font-size: 16.5px; line-height: 1.85; max-width: 62ch; margin: 12px 0 0; }
+.game-lead .ar { display: block; color: #b9b8c8; font-family: "Cairo", sans-serif; direction: rtl; text-align: left; font-size: 15.5px; margin-top: 7px; }
+.game-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 28px; }
+.game-box { border: 1px solid var(--line-soft); border-radius: 20px; padding: 22px 24px; background: rgba(255, 255, 255, 0.022); }
+.game-box h3 { font-family: "Manrope", sans-serif; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin: 0 0 14px; }
+.game-box ol, .game-box ul { margin: 0; padding-inline-start: 20px; display: grid; gap: 10px; }
+.game-box li { color: var(--cream); font-size: 15.5px; line-height: 1.75; }
+.game-box li .ar { display: block; color: #b9b8c8; font-family: "Cairo", sans-serif; direction: rtl; text-align: left; font-size: 14.5px; margin-top: 3px; }
+.game-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 18px; }
+.game-facts .f { border: 1px solid var(--line-soft); border-radius: 16px; padding: 14px 16px; background: rgba(255, 255, 255, 0.02); }
+.game-facts .f b { display: block; font-family: "Manrope", sans-serif; font-size: 15px; color: var(--cream); line-height: 1.35; }
+.game-facts .f span { display: block; font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
+.game-facts .f em { display: block; font-style: normal; font-family: "Cairo", sans-serif; direction: rtl; text-align: left; color: #b9b8c8; font-size: 13.5px; margin-top: 4px; }
+.game-why { margin-top: 18px; border: 1px solid var(--line); border-radius: 20px; padding: 22px 24px; background: linear-gradient(160deg, rgba(214, 178, 94, 0.07), rgba(255, 255, 255, 0.012)); }
+.game-why h3 { font-family: "Manrope", sans-serif; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin: 0 0 14px; }
+.game-why ul { margin: 0; padding-inline-start: 20px; display: grid; gap: 9px; }
+.game-why li { color: var(--cream); font-size: 15.5px; line-height: 1.7; }
+.game-why li .ar { display: block; color: #b9b8c8; font-family: "Cairo", sans-serif; direction: rtl; text-align: left; font-size: 14.5px; margin-top: 3px; }
+.game-cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; align-items: center; }
+.game-cta-row .soon-note { color: var(--muted); font-size: 14.5px; }
+.game-cta-row .soon-note .ar { display: block; font-family: "Cairo", sans-serif; direction: rtl; text-align: left; font-size: 14px; margin-top: 3px; }
+@media (max-width: 900px) {
+  .game-grid { grid-template-columns: 1fr; }
+  .game-facts { grid-template-columns: 1fr 1fr; }
+  .game-sec { padding: 46px 0; }
+}
+@media (max-width: 560px) {
+  .game-box, .game-why { padding: 18px 18px; }
+  .game-facts { grid-template-columns: 1fr; }
+  body[data-page="games"] .display .t-ar { font-size: 0.78em; }
+}
+
+/* test buttons must wrap inside the card on phones */
+.test-app-btn { width: 100%; max-width: 100%; white-space: normal; justify-content: center; text-align: center; }
+.test-app-btn span { white-space: normal; }
+.test-step-body { min-width: 0; }
+.test-step p { overflow-wrap: anywhere; }
+body[data-page="games"] .test-card { overflow-x: clip; }
+
+/* gold buttons: dark label on gold, both languages */
+.test-cta, .test-cta .t-en, .test-cta .t-ar { color: #1d1608 !important; }
+
+/* generic .ar line (game pages): always on its own line, Arabic shape */
+body[data-page="games"] .ar { display: block; direction: rtl; text-align: left; font-family: "Cairo", "Noto Kufi Arabic", sans-serif; }
+body[data-page="games"] .card h3 .ar { font-size: 0.84em; color: var(--gold-l); margin-top: 5px; font-weight: 700; }
+body[data-page="games"] .card p .ar { font-size: 0.95em; color: #b9b8c8; margin-top: 6px; line-height: 1.8; }
