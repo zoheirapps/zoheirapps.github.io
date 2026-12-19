@@ -287,3 +287,12 @@ img[src*="icon-quran"] { background: linear-gradient(150deg, #10402e, #071a11); 
 .why-item b { display: block; color: var(--cream); font-size: 16.5px; margin-bottom: 3px; }
 .why-item p { margin: 0; color: var(--muted); font-size: 14.5px; line-height: 1.65; }
 @media (max-width: 900px) { .online-grid, .why-grid { grid-template-columns: 1fr; } .online-card, .why-card { padding: 28px 22px; } }
+/* bilingual blocks: English first, Arabic under it */
+.bi-en { display: block; }
+.bi-ar { display: block; direction: rtl; text-align: left; }
+.online-card .display .bi-ar, .why-card .display .bi-ar { font-size: 0.78em; color: var(--gold-l); margin-top: 6px; }
+.online-card .lead .bi-ar, .why-card .lead .bi-ar { font-size: 0.9em; margin-top: 8px; opacity: 0.92; }
+.online-item .bi-ar, .why-item .bi-ar { font-size: 14px; color: var(--gold); margin-top: 2px; }
+.online-item p.bi-ar, .why-item p.bi-ar { color: var(--muted); margin-top: 4px; }
+.online-card .lead, .why-card .lead { line-height: 1.75; }
+.online-note .bi-ar { margin-top: 6px; }
