@@ -449,3 +449,4 @@ body[data-page="games"] .test-card { overflow-x: clip; }
 body[data-page="games"] .ar { display: block; direction: rtl; text-align: left; font-family: "Cairo", "Noto Kufi Arabic", sans-serif; }
 body[data-page="games"] .card h3 .ar { font-size: 0.84em; color: var(--gold-l); margin-top: 5px; font-weight: 700; }
 body[data-page="games"] .card p .ar { font-size: 0.95em; color: #b9b8c8; margin-top: 6px; line-height: 1.8; }
+@media (max-width: 560px) { .game-box .game-facts { grid-template-columns: 1fr !important; } }
